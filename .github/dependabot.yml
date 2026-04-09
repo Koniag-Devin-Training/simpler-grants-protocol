@@ -1,0 +1,112 @@
+version: 2
+
+updates:
+  # Root workspace
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # lib/cli
+  - package-ecosystem: "npm"
+    directory: "/lib/cli"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # lib/core
+  - package-ecosystem: "npm"
+    directory: "/lib/core"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # lib/ts-sdk
+  - package-ecosystem: "npm"
+    directory: "/lib/ts-sdk"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # lib/changelog-emitter
+  - package-ecosystem: "npm"
+    directory: "/lib/changelog-emitter"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # website
+  - package-ecosystem: "npm"
+    directory: "/website"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # templates/express-js
+  - package-ecosystem: "npm"
+    directory: "/templates/express-js"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # templates/quickstart
+  - package-ecosystem: "npm"
+    directory: "/templates/quickstart"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # lib/python-sdk
+  - package-ecosystem: "pip"
+    directory: "/lib/python-sdk"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # templates/fast-api
+  - package-ecosystem: "pip"
+    directory: "/templates/fast-api"
+    schedule:
+      interval: "weekly"
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
