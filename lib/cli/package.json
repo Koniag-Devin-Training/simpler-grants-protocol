@@ -59,7 +59,7 @@
     "@typespec/compiler": "catalog:",
     "chalk": "^4.1.2",
     "commander": "^12.1.0",
-    "express": "^4.22.1",
+    "express": "^5.1.0",
     "inquirer": "^9.3.8",
     "js-yaml": "^4.1.1",
     "json-schema-merge-allof": "^0.8.1",
@@ -70,7 +70,7 @@
   "devDependencies": {
     "@common-grants/core": "workspace:*",
     "@eslint/js": "^9.39.4",
-    "@types/express": "^4.17.25",
+    "@types/express": "^5.0.0",
     "@types/inquirer": "^9.0.9",
     "@types/js-yaml": "^4.0.9",
     "@types/json-schema-merge-allof": "^0.6.5",
